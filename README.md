@@ -6,10 +6,28 @@
 
 ---
 
+## Current implementation status (13 December 2026)
+
+| Area | Implemented | Planned |
+| :--- | :--- | :--- |
+| API | FastAPI with 5 endpoints | Extended filters and error handling |
+| Search | Keyword and prefix matching | BM25 baseline, hybrid retrieval with multilingual embeddings |
+| Data | 8 records and 3 bundles hard-coded, not re-verified | 100+ sourced records in PostgreSQL |
+| Frontend | `package.json` and README only | Next.js interface |
+| Evaluation | 6 automated tests | Frozen KZ/RU/mixed benchmark |
+
+The description below is the **target design**. Documents `docs/01`-`docs/11` are pre-course drafts
+(snapshot `pre-defense-1`): their claims, including user research, supervisor feedback and metrics,
+have not been re-verified and are not used as PA1 evidence.
+
+PA1 materials: [project charter](docs/PA1/charter.md), [AI use log](docs/ai-log.md).
+
+---
+
 ## 1. Executive Summary & Problem Statement
 Citizens and entrepreneurs in the Republic of Kazakhstan frequently struggle to find the right public service regulation because statutory standards are written in complex legal terminology, while standard portal search engines rely on rigid keyword matching.
 
-**GovNav KZ** is a full-stack intelligent navigation platform powered by a hybrid Natural Language Processing (NLP) pipeline (`spaCy`, `Scikit-learn`, `Hugging Face Transformers`) and a deterministic `PostgreSQL` knowledge base. It understands conversational queries in **Kazakh, Russian, and English**, maps them to verified public service passports without generative hallucinations, and recommends sequential follow-up services for real-world life situations.
+**GovNav KZ** is planned as a full-stack intelligent navigation platform powered by a hybrid Natural Language Processing (NLP) pipeline (`spaCy`, `Scikit-learn`, `Hugging Face Transformers`) and a deterministic `PostgreSQL` knowledge base. It understands conversational queries in **Kazakh, Russian, and English**, maps them to verified public service passports without generative hallucinations, and recommends sequential follow-up services for real-world life situations.
 
 ---
 
@@ -28,17 +46,17 @@ Citizens and entrepreneurs in the Republic of Kazakhstan frequently struggle to 
 
 | # | Mandatory Pre-Defense 1 Deliverable | Repository Document Link | Status |
 | :--- | :--- | :--- | :--- |
-| **01** | **Project Proposal, Aim, Objectives & Scope** | [`docs/01-project-proposal.md`](docs/01-project-proposal.md) | Completed |
-| **02** | **Evidence of Relevance & 5 User Interviews** | [`docs/02-evidence-of-relevance.md`](docs/02-evidence-of-relevance.md) | Completed |
-| **03** | **Critical Literature Review (12 Scientific Sources)** | [`docs/03-literature-review.md`](docs/03-literature-review.md) | Completed |
-| **04** | **Existing System Comparison Matrix (5 Systems x 8 Criteria)** | [`docs/04-existing-system-comparison.md`](docs/04-existing-system-comparison.md) | Completed |
-| **05** | **Technology Stack Comparison & Justification** | [`docs/05-technology-comparison.md`](docs/05-technology-comparison.md) | Completed |
-| **06** | **Functional & Non-Functional Requirements Specification** | [`docs/06-requirements-specification.md`](docs/06-requirements-specification.md) | Completed |
-| **07** | **System Architecture & Editable C4/UML Diagrams** | [`docs/07-architecture.md`](docs/07-architecture.md) & [`diagrams/`](diagrams/) | Completed |
-| **08** | **UX Wireframes & REST API Prototype Specification** | [`docs/08-ux-and-api-prototype.md`](docs/08-ux-and-api-prototype.md) | Completed |
-| **09** | **Verification Plan & Baseline vs. Hybrid Evaluation** | [`docs/09-verification-and-evaluation-plan.md`](docs/09-verification-and-evaluation-plan.md) | Completed |
-| **10** | **Project Management, YouTrack Traceability & Risk Matrix** | [`docs/10-project-management-and-risks.md`](docs/10-project-management-and-risks.md) | Completed |
-| **11** | **Supervisor Feedback & Iterative Improvement Log** | [`docs/11-supervisor-feedback.md`](docs/11-supervisor-feedback.md) | Completed |
+| **01** | **Project Proposal, Aim, Objectives & Scope** | [`docs/01-project-proposal.md`](docs/01-project-proposal.md) | Draft |
+| **02** | **Evidence of Relevance & 5 User Interviews** | [`docs/02-evidence-of-relevance.md`](docs/02-evidence-of-relevance.md) | Draft |
+| **03** | **Critical Literature Review (12 Scientific Sources)** | [`docs/03-literature-review.md`](docs/03-literature-review.md) | Draft |
+| **04** | **Existing System Comparison Matrix (5 Systems x 8 Criteria)** | [`docs/04-existing-system-comparison.md`](docs/04-existing-system-comparison.md) | Draft |
+| **05** | **Technology Stack Comparison & Justification** | [`docs/05-technology-comparison.md`](docs/05-technology-comparison.md) | Draft |
+| **06** | **Functional & Non-Functional Requirements Specification** | [`docs/06-requirements-specification.md`](docs/06-requirements-specification.md) | Draft |
+| **07** | **System Architecture & Editable C4/UML Diagrams** | [`docs/07-architecture.md`](docs/07-architecture.md) & [`diagrams/`](diagrams/) | Draft |
+| **08** | **UX Wireframes & REST API Prototype Specification** | [`docs/08-ux-and-api-prototype.md`](docs/08-ux-and-api-prototype.md) | Draft |
+| **09** | **Verification Plan & Baseline vs. Hybrid Evaluation** | [`docs/09-verification-and-evaluation-plan.md`](docs/09-verification-and-evaluation-plan.md) | Draft |
+| **10** | **Project Management, YouTrack Traceability & Risk Matrix** | [`docs/10-project-management-and-risks.md`](docs/10-project-management-and-risks.md) | Draft |
+| **11** | **Supervisor Feedback & Iterative Improvement Log** | [`docs/11-supervisor-feedback.md`](docs/11-supervisor-feedback.md) | Draft |
 
 ---
 
